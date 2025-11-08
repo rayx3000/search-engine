@@ -4,24 +4,24 @@ import './Main.css'
 const Main = () => {
   return (
     <div className='main'>
-      <div class="search-bar">
-            <div class="title-container">
+      <div className="search-bar">
+            <div className="title-container">
                 <h1>Hai!!</h1>
             </div>
-            <div class="input-container">
-                <div class="input-box">
-                    <div class="attach">
-                        <span class="material-symbols-outlined">link</span>
+            <div className="input-container">
+                <div className="input-box">
+                    <div className="attach">
+                        <span className="material-symbols-outlined">link</span>
                     </div>
-                    <div class="input-div">
+                    <div className="input-div">
                         <input />
                     </div>
-                    <div class="send">
-                        <span class="material-symbols-outlined">arrow_forward</span>
+                    <div className="send">
+                        <span className="material-symbols-outlined">arrow_forward</span>
                     </div>
                 </div>
-                <div class="microphone">
-                    <span class="material-symbols-outlined">mic</span>
+                <div className="microphone">
+                    <span className="material-symbols-outlined">mic</span>
                 </div>
             </div>
         </div>

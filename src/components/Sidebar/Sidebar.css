@@ -1,7 +1,7 @@
 .menu-bar{
     position: fixed;
-    background: #f06b05;    
-    background: linear-gradient(90deg, rgba(240, 107, 5, 1) 0%, rgb(255, 156, 80) 50%, rgba(240, 107, 5, 1) 100%);
+    background: #f0b905;    
+    background: linear-gradient(90deg, #f0b905 0%, #ffd650 50%, #f0b905 100%);
     top: 0px;
     left: 0px;
     width: 280px; /* Increased width to prevent text wrapping */
@@ -57,11 +57,11 @@
 }
 
 .feature-label:hover, .account-container:hover, .account-option:hover, .log-out-option:hover{
-    background: #ee7921;
+    background: #ebc23d
 }
 
 .feature-label:active, .account-container:active, .account-option:active, .log-out-option:active{
-    background: #ee8535;
+    background: #ffe07a;
 }
 
 .account-bar{
