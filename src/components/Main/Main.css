@@ -80,6 +80,10 @@
     color: rgb(225, 202, 98);
 }
 
+.microphone:active{
+    transform: scale(0.9);
+}
+
 @media(max-width: 1000px) {
     .title-container h1{
         font-size: 3.5em;

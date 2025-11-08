@@ -40,7 +40,8 @@
 
 .nav-buttons span:active, .nav-left span:active {
     opacity: 0.75;
-    color: rgb(252, 234, 77);
+    color: rgb(253, 242, 145);
+    transform: scale(0.9);
 }
 
 .profile-pic:hover {
@@ -49,6 +50,7 @@
 
 .profile-pic:active {
     opacity: 0.75;
+    transform: scale(0.9);
 }
 
 @media (max-width: 1200px) {
