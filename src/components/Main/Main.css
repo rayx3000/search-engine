@@ -14,7 +14,7 @@
 
 .title-container h1{
     font-family: "Dancing Script", cursive;
-    color: rgb(255, 123, 0);
+    color: rgb(255, 174, 0);
     font-size: 4.25em;
 }
 
@@ -30,11 +30,11 @@
 }
 
 .input-box div{
-    background-color:  rgb(255, 191, 87);
+    background-color:  rgb(255, 230, 87);
 }
 
 .input-div input{
-    background-color:  rgb(255, 191, 87);
+    background-color: rgb(255, 230, 87);
     border: none;
     font-size: 1em;
     padding: 10px;
@@ -56,7 +56,7 @@
 }
 
 .microphone{
-    background-color: rgb(255, 191, 87);
+    background-color: rgb(255, 230, 87);
     border-radius: 25px;
     width: 35px;
     text-align: center;
@@ -71,13 +71,13 @@
 
 .attach:hover, .send:hover, .microphone:hover{
     opacity: 0.85;
-    color: rgb(246, 129, 5);
+    color: rgb(246, 210, 5);
     cursor: pointer;
 }
 
 .attach:active, .send:active, .microphone:active{
     opacity: 0.75;
-    color: rgb(225, 164, 98);
+    color: rgb(225, 202, 98);
 }
 
 @media(max-width: 1000px) {

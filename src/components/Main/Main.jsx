@@ -6,7 +6,7 @@ const Main = () => {
     <div className='main'>
       <div class="search-bar">
             <div class="title-container">
-                <h1>Eyy!</h1>
+                <h1>Hai!!</h1>
             </div>
             <div class="input-container">
                 <div class="input-box">
