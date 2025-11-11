@@ -1,0 +1,11 @@
+.menu-tab{
+    position: absolute;
+    background: #f0b905;    
+    background: linear-gradient(90deg, #f0b905 0%, #ffd650 50%, #f0b905 100%);
+    top: 39px;
+    right: 42px;
+    border-radius: 12px;
+    max-width: 425px;
+    width: 100%;
+    overflow: hidden;
+}

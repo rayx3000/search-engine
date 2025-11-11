@@ -1,64 +1,53 @@
-export const appTabContent = [
-    {
-        app_name: "Socials",
-        app_icon: "groups_2",
-        color: "rgb(255, 183, 0)"
-    },
-    {
-        app_name: "EVidz",
-        app_icon: "movie",
-        color: "rgb(255, 8, 94);"
-    },
+export const notificationData = [
     
     {
-        app_name: "EClipz",
-        app_icon: "video_library",
-        color: "rgb(178, 9, 234)"
-    },
-    
-    {
-        app_name: "Chat",
-        app_icon: "chat",
-        color: "rgb(145, 250, 9)"
+        notificationType: "user-account",
+        notificationName: "Sophia May",
+        notificationDescription: "React to your video you posted",
+        notificationTime: "3h"
     },
     {
-        app_name: "AI Hub",
-        app_icon: "smart_toy",
-        color: "rgb(19, 236, 106)"
+        notificationType: "user-account",
+        notificationName: "Jay Santos",
+        notificationDescription: "Shared Your Post",
+        notificationTime: "5h"
     },
     {
-        app_name: "EyyDit",
-        app_icon: "art_track",
-        color: "rgba(139, 247, 8, 1)"
+        notificationType: "email",
+        notificationName: "Steam",
+        notificationDescription: "Verify Your Account",
+        notificationTime: "8h"
     },
     {
-        app_name: "EyyLenz",
-        app_icon: "camera",
-        color: "rgba(14, 168, 245, 1)"
+        notificationType: "user-account",
+        notificationName: "Kim Smith",
+        notificationDescription: "React to your photo you posted",
+        notificationTime: "10h"
     },
     {
-        app_name: "EMuzik",
-        app_icon: "music_note",
-        color: "rgba(34, 250, 1, 1)"
+        notificationType: "user-account",
+        notificationName: "Mark Josh Reyes",
+        notificationDescription: "React to your post you shared",
+        notificationTime: "12h"
     },
     {
-        app_name: "EyyMapz",
-        app_icon: "smart_toy",
-        color: "rgba(255, 255, 2, 1)"
+        notificationType: "user-account",
+        notificationName: "Kuya Jay",
+        notificationDescription: "Subscribed to your EVidz Channel",
+        notificationTime: "20h"
     },
     {
-        app_name: "EyyHelpz",
-        app_icon: "smart_toy",
-        color: "rgba(27, 148, 0, 1)"
+        notificationType: "user-account",
+        notificationName: "Ashley Mae",
+        notificationDescription: "Followed your EClipz account",
+        notificationTime: "1d"
     },
     {
-        app_name: "EyyNewz",
-        app_icon: "news",
-        color: "rgba(6, 59, 250, 1)"
-    },
-    {
-        app_name: "EyyLand",
-        app_icon: "forest",
-        color: "rgba(5, 168, 30, 1)"
-    },
-]
+        notificationType: "waving_hand",
+        notificationName: "Eyy",
+        notificationDescription: "Welcome to Eyy!",
+        notificationTime: "2d"
+    }
+
+];
+
