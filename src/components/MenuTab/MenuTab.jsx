@@ -1,5 +1,5 @@
 import React from 'react'
-import apps from '../../../src/data/apps.js'
+import './MenuTab.css'
 
 const MenuTab = () => {
   return (
