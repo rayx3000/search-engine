@@ -9,3 +9,35 @@
     width: 100%;
     overflow: hidden;
 }
+
+.menu-tab h3{
+    margin-left: 12px;
+}
+
+.apps-content{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+    padding: 20px;
+    overflow: auto;
+    max-height: 400px;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    padding: 35px 20px;
+    background-color: #888888;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.app:hover{
+    opacity: 0.85;
+}
+
+.app:active{
+    opacity: 0.75;
+}

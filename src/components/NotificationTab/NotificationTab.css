@@ -1,0 +1,73 @@
+.notification-tab{
+    position: absolute;
+    background: #f0b905;    
+    background: linear-gradient(90deg, #f0b905 0%, #ffd650 50%, #f0b905 100%);
+    top: 39px;
+    right: 42px;
+    border-radius: 12px;
+    max-width: 425px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.notifications-content{
+    max-height: 440px;
+    overflow-y: auto;
+    height: 100%;
+}
+
+.tab h3{
+    margin-left: 12px;
+}
+
+.notification{
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    cursor: pointer;
+    overflow-y: hidden;
+}
+
+.notification-empty{
+    text-align: center;
+    padding: 25% 0;
+    font-size: 0.93em;
+    font-weight: bold;
+}
+
+.notification:hover{
+    background: #e3731e;
+}
+
+.notification:active{
+    background: #db8340;
+}
+
+.notification-profile-icon{
+    background-color: #888888;
+    width: 35px;
+    height: 35px;
+    border-radius: 18px;
+}
+
+.notification-icon{
+    width: 35px;
+    height: 35px;
+    text-align: center;
+}
+
+.notification-label{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: -5px;
+}
+
+#notification-name{
+    font-weight: bold;
+}
+
+#notification-time{
+    font-size: 13.5px;
+    color: #555;
+}
