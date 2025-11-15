@@ -33,19 +33,19 @@ export const notificationData = [
     {
         notificationType: "user-account",
         notificationName: "Kuya Jay",
-        notificationDescription: "Subscribed to your EVidz Channel",
+        notificationDescription: "Subscribed to your XVidz Channel",
         notificationTime: "20h"
     },
     {
         notificationType: "user-account",
         notificationName: "Ashley Mae",
-        notificationDescription: "Followed your EClipz account",
+        notificationDescription: "Followed your XClipz account",
         notificationTime: "1d"
     },
     {
         notificationType: "waving_hand",
         notificationName: "Eyy",
-        notificationDescription: "Welcome to Eyy!",
+        notificationDescription: "Welcome to Hau!",
         notificationTime: "2d"
     }
 
