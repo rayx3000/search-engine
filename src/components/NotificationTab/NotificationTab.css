@@ -36,11 +36,11 @@
 }
 
 .notification:hover{
-    background: #e3731e;
+    background: #ffd138;  
 }
 
 .notification:active{
-    background: #db8340;
+    background: #f5d364;  
 }
 
 .notification-profile-icon{
